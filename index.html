@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WorkBuddy 专家与演示 · 安妈的小记录</title>
+<title>WorkBuddy 专家目录 · 安妈的小记录</title>
 <style>
   :root { --bg:#FBF7F3; --ink:#2B2622; --ink2:#5C534B; --brand:#D4453A; --line:#E2D5C9; --card:#FFFFFF; }
   * { box-sizing: border-box; }
@@ -22,10 +22,7 @@
          background:#FDF3F1; border-radius:999px; padding:2px 10px; margin-bottom:10px; }
   .card h2 { font-size:22px; margin:0 0 8px; }
   .card p { margin:0; color:var(--ink2); font-size:14.5px; }
-  .links { margin-top:16px; display:flex; flex-wrap:wrap; gap:10px; }
-  .btn { display:inline-block; font-size:14px; padding:8px 16px; border-radius:10px;
-         text-decoration:none; border:1px solid var(--line); color:var(--ink); background:#fff; }
-  .btn.primary { background:var(--brand); border-color:var(--brand); color:#fff; }
+  .go { margin-top:16px; font-size:14px; color:var(--brand); font-weight:600; }
   .note { margin-top:44px; color:var(--ink2); font-size:13px; border-top:1px solid var(--line); padding-top:18px; }
   .note code { background:#F3ECE5; padding:1px 6px; border-radius:5px; font-size:12.5px; }
 </style>
@@ -33,23 +30,18 @@
 <body>
 <div class="wrap">
   <div class="brand">安妈的小记录</div>
-  <h1>WorkBuddy 专家 · 演示与安装包</h1>
-  <p class="sub">每个专家一个独立目录，演示页面、专家包与安装说明都放在各自目录里。</p>
+  <h1>WorkBuddy 专家目录</h1>
+  <p class="sub">每个专家一个独立目录，演示页、专家包与安装说明都放在各自目录里。</p>
 
-  <div class="card">
+  <a class="card" href="./my-policy-keeper/">
     <span class="tag">专家 · 保险</span>
     <h2>家庭保单管理工作台（我的保单管家）</h2>
     <p>一句话搭好文件夹、清单、打印版和只读页面；之后传保单自动录入、改保单、查保费保额，清单每次变动都同步打印版 PDF。</p>
-    <div class="links">
-      <a class="btn primary" href="./my-policy-keeper/">打开交互演示</a>
-      <a class="btn" href="./my-policy-keeper/my-policy-keeper.zip">下载专家包（v1.3.0）</a>
-      <a class="btn" href="./my-policy-keeper/专家包安装与试用说明.md">安装与试用说明</a>
-    </div>
-  </div>
+    <div class="go">进入专家目录 →</div>
+  </a>
 
   <div class="note">
-    演示页内为 16 条示例数据，仅作界面与交互展示，不保存任何输入。更多专家陆续增加，期待下一个目录。
-    <br>目录约定：<code>/&lt;专家目录&gt;/index.html</code> 为演示页，同目录放专家包 zip 与安装说明。
+    目录约定：<code>/&lt;专家目录&gt;/</code> 为专家入口页，同目录放 <code>demo.html</code>、专家包 zip 与安装说明。
     <br>© 安妈的小记录 · 保留所有权利。
   </div>
 </div>
