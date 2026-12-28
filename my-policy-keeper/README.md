@@ -4,10 +4,10 @@
 
 ## 链接
 
-- 专家入口页（GitHub Pages）：https://christhinking.github.io/workbuddy-skills/my-policy-keeper/
-- 交互演示：https://christhinking.github.io/workbuddy-skills/my-policy-keeper/demo.html
+- 专家入口页（主站）：https://workbuddy-skills.pages.dev/my-policy-keeper/
+- 交互演示：https://workbuddy-skills.pages.dev/my-policy-keeper/demo.html
 - 备用镜像（jsDelivr）：https://cdn.jsdelivr.net/gh/ChrisThinking/workbuddy-skills@main/my-policy-keeper/demo.html
-- 专家包下载：[`my-policy-keeper.zip`](./my-policy-keeper.zip)（v1.3.0，约 0.5 MB）
+- 专家包下载：[`my-policy-keeper.zip`](./my-policy-keeper.zip)（v1.4.0，约 0.5 MB）
 - 安装说明：[`专家包安装与试用说明.md`](./专家包安装与试用说明.md)
 
 ## 目录文件

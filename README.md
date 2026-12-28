@@ -2,7 +2,7 @@
 
 安妈的小记录的 WorkBuddy 专家、交互演示与安装包仓库，用 GitHub Pages 托管。
 
-**总入口：** https://christhinking.github.io/workbuddy-skills/
+**总入口：** https://workbuddy-skills.pages.dev/ （主站 Cloudflare Pages，对应本仓库根目录；GitHub Pages 地址 `https://christhinking.github.io/workbuddy-skills/` 同样可用）
 
 ## 目录约定
 
@@ -33,9 +33,9 @@
 - 更新专家包：覆盖同名 zip 与安装说明，并同步修改该目录 `index.html` 里的版本号。
 - 新增专家：新建 `<专家目录>/`，放入上面约定的文件，并在根目录 `index.html` 增加一张卡片。
 
-## 备用镜像（jsDelivr）
+## 镜像（jsDelivr）
 
-路径同样沿用目录结构，例如演示页：
+路径同样沿用目录结构，主站不通时可作备用：
 `https://cdn.jsdelivr.net/gh/ChrisThinking/workbuddy-skills@main/my-policy-keeper/demo.html`
 
 ## 版权
