@@ -1,19 +1,40 @@
-# 家庭保单管理工作台 · 交互演示（demo）
+# workbuddy-skills
 
-「家庭保单管理工作台」的只读交互演示页，内含 16 条**示例**保单，仅用于展示界面与交互，不保存任何输入。
+安妈的小记录的 WorkBuddy 专家、交互演示与安装包仓库，用 GitHub Pages 托管。
 
-- 在线体验（GitHub Pages）：https://christhinking.github.io/workbuddy-skills/
-- 单文件自包含：`index.html`（内嵌示例电子保单与打印版 PDF，无需其他资源）
-- 页面版本：`2026-12-22.4`（见 HTML 内 `<script id="mock-contract">` 的 `version` 字段）
+**入口页：** https://christhinking.github.io/workbuddy-skills/
 
-## 说明
+## 目录约定
 
-- 页面为只读演示：顶部 5 个数字、四个页签（保单台账 / 缴费计划 / 结构分析 / 续保与满期时间轴），页签最后有「简版保单整理（可打印 PDF）」下载按钮，点开一行可看详情与示例电子保单。
-- 如需在自己家的保单上搭同款工作台，请按《家庭保单管理工作台 · 使用步骤》在电脑版 WorkBuddy 里操作。
+每个专家一个独立目录，未来新增专家只需再加一个目录：
+
+```
+.
+├── index.html                     # 入口页：列出所有专家（演示 / 专家包 / 安装说明）
+├── .nojekyll                      # 关闭 Jekyll，静态文件原样发布
+└── <专家目录>/                     # 例：my-policy-keeper/
+    ├── index.html                 # 交互演示页（GitHub Pages 直接访问该目录）
+    ├── README.md                  # 该专家的说明与链接
+    ├── <专家目录>.zip              # 专家包，供客户下载安装
+    └── 专家包安装与试用说明.md       # 客户看得懂的安装与试用说明
+```
+
+## 当前目录
+
+| 目录 | 专家 | 演示页 | 专家包 |
+|---|---|---|---|
+| [`my-policy-keeper/`](./my-policy-keeper/) | 家庭保单管理工作台（我的保单管家） | https://christhinking.github.io/workbuddy-skills/my-policy-keeper/ | [`my-policy-keeper.zip`](./my-policy-keeper/my-policy-keeper.zip) |
 
 ## 更新方式
 
-直接替换根目录的 `index.html` 并提交到 `main` 分支，GitHub Pages 会在约 1 分钟内自动生效。
+- 更新演示页：直接替换对应目录里的 `index.html` 并提交到 `main`，约 1 分钟生效。
+- 更新专家包：覆盖同名 zip 与安装说明，同时更新入口页里的版本号。
+- 新增专家：新建 `<专家目录>/`，放入上面约定的文件，并在入口页 `index.html` 增加一张卡片。
+
+## 备用镜像（jsDelivr）
+
+路径同样沿用目录结构，例如演示页：
+`https://cdn.jsdelivr.net/gh/ChrisThinking/workbuddy-skills@main/my-policy-keeper/index.html`
 
 ## 版权
 
